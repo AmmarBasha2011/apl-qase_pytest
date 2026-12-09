@@ -1,20 +1,20 @@
 {
-  "name": "qase_pytest",
-  "package": "qase-pytest",
-  "version": "1.0.0",
-  "title": "مكتبة qase_pytest — مكتبة qase للغة APL للغة APL",
-  "description": "مكتبة qase للغة APL. كلمات عربية للغة APL تلف حزمة qase.",
-  "entry": "qase_pytest_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "qase-pytest"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "qase_pytest"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-qase_pytest"
+ "name": "qase_pytest",
+ "package": "qase-pytest",
+ "version": "1.0.0",
+ "title": "مكتبة qase_pytest للغة APL",
+ "description": "مكتبة qase للغة APL. كلمات عربية للغة APL تلف حزمة qase.",
+ "entry": "qase_pytest_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "qase-pytest"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "qase_pytest"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-qase_pytest"
 }
